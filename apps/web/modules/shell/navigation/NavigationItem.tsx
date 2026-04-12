@@ -129,10 +129,10 @@ export const NavigationItem: React.FC<{
                           trackNavigationClick(childItem.name, item.name);
                         }}
                         className={classNames(
-                          "group relative block rounded-md px-3 py-1 text-sm font-medium",
+                          "group relative block rounded-md px-3 py-1 text-sm font-medium transition text-[#c8c7cc]",
                           childIsCurrent
-                            ? "bg-emphasis text-white"
-                            : "hover:bg-emphasis text-mute hover:text-emphasis"
+                            ? "bg-[linear-gradient(to_bottom,#1e84fd,#0060e0)] text-[#ffffff] shadow-[inset_0_1px_3px_rgba(0,0,0,0.4)]"
+                            : "hover:bg-[linear-gradient(to_bottom,#5a5a5a,#3a3a3a)] hover:text-[#ffffff]"
                         )}>
                         {t(childItem.name)}
                       </Link>
@@ -158,12 +158,12 @@ export const NavigationItem: React.FC<{
               }
             }}
             className={classNames(
-              "todesktop:py-[7px] text-default group relative flex w-full items-center rounded-md px-2 py-1.5 text-sm font-medium transition",
+              "todesktop:py-[7px] text-[#c8c7cc] group relative flex w-full items-center rounded-md px-2 py-1.5 text-sm font-medium transition",
               "aria-[aria-current='page']:bg-transparent!",
-              "[&[aria-current='page']]:text-emphasis mt-0.5 text-sm",
+              "[&[aria-current='page']]:bg-[linear-gradient(to_bottom,#1e84fd,#0060e0)] [&[aria-current='page']]:text-[#ffffff] [&[aria-current='page']]:shadow-[inset_0_1px_3px_rgba(0,0,0,0.4)] mt-0.5 text-sm",
               "md:justify-center lg:justify-start",
               isLocaleReady
-                ? "hover:bg-subtle todesktop:[&[aria-current='page']]:bg-emphasis todesktop:hover:bg-transparent hover:text-emphasis"
+                ? "hover:bg-[linear-gradient(to_bottom,#5a5a5a,#3a3a3a)] hover:text-[#ffffff]"
                 : ""
             )}>
             {item.icon && (
@@ -211,17 +211,17 @@ export const NavigationItem: React.FC<{
             aria-label={t(item.name)}
             target={item.target}
             className={classNames(
-              "todesktop:py-[7px] text-default group flex items-center rounded-md px-2 py-1.5 text-sm font-medium transition",
+              "todesktop:py-[7px] text-[#c8c7cc] group flex items-center rounded-md px-2 py-1.5 text-sm font-medium transition",
               item.child
-                ? `aria-[aria-current='page']:bg-transparent!`
-                : `[&[aria-current='page']]:bg-emphasis`,
+                ? `[&[aria-current='page']]:bg-transparent!`
+                : `[&[aria-current='page']]:bg-[linear-gradient(to_bottom,#1e84fd,#0060e0)] [&[aria-current='page']]:text-[#ffffff] [&[aria-current='page']]:shadow-[inset_0_1px_3px_rgba(0,0,0,0.4)]`,
               isChild
-                ? `[&[aria-current='page']]:text-emphasis [&[aria-current='page']]:bg-emphasis hidden h-8 pl-16 lg:flex lg:pl-11 ${
-                    props.index === 0 ? "mt-0" : "mt-1  hover:mt-1 [&[aria-current='page']]:mt-1"
+                ? `hidden h-8 pl-16 lg:flex lg:pl-11 ${
+                    props.index === 0 ? "mt-0" : "mt-1 hover:mt-1 [&[aria-current='page']]:mt-1"
                   }`
-                : "[&[aria-current='page']]:text-emphasis mt-0.5 text-sm md:justify-center lg:justify-start",
+                : "mt-0.5 text-sm md:justify-center lg:justify-start",
               isLocaleReady
-                ? "hover:bg-subtle todesktop:[&[aria-current='page']]:bg-emphasis todesktop:hover:bg-transparent hover:text-emphasis"
+                ? "hover:bg-[linear-gradient(to_bottom,#5a5a5a,#3a3a3a)] hover:text-[#ffffff]"
                 : ""
             )}
             aria-current={current ? "page" : undefined}>

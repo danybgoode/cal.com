@@ -81,7 +81,7 @@ export function SideBar({ bannersHeight, user }: SideBarProps) {
       <aside
         style={!isPlatformPages ? sidebarStylingAttributes : {}}
         className={classNames(
-          "bg-cal-muted border-muted fixed left-0 hidden h-full w-14 flex-col overflow-y-auto overflow-x-hidden border-r md:sticky md:flex lg:w-56 lg:px-3",
+          "bg-[linear-gradient(to_bottom,#4a4a4a,#2a2a2a)] border-r border-[#1a1a1a] shadow-[inset_-1px_0_0_rgba(255,255,255,0.05)] fixed left-0 hidden h-full w-14 flex-col overflow-y-auto overflow-x-hidden md:sticky md:flex lg:w-56 lg:px-3",
           !isPlatformPages && "max-h-screen"
         )}>
         <div className="flex h-full flex-col justify-between py-3 lg:pt-4">
@@ -157,9 +157,9 @@ export function SideBar({ bannersHeight, user }: SideBarProps) {
                   target={item.target}
                   className={classNames(
                     "text-left",
-                    "[&[aria-current='page']]:bg-emphasis text-default justify-right group flex items-center rounded-md px-2 py-1.5 text-sm font-medium transition",
-                    "[&[aria-current='page']]:text-emphasis mt-0.5 w-full text-sm",
-                    isLocaleReady ? "hover:bg-subtle hover:text-emphasis" : "",
+                    "text-[#c8c7cc] bg-transparent justify-right group flex items-center rounded-md px-2 py-1.5 text-sm font-medium transition",
+                    "[&[aria-current='page']]:bg-[linear-gradient(to_bottom,#1e84fd,#0060e0)] [&[aria-current='page']]:text-[#ffffff] [&[aria-current='page']]:shadow-[inset_0_1px_3px_rgba(0,0,0,0.4)] mt-0.5 w-full text-sm",
+                    isLocaleReady ? "hover:bg-[linear-gradient(to_bottom,#5a5a5a,#3a3a3a)] hover:text-[#fff]" : "",
                     index === 0 && "mt-3"
                   )}
                   onClick={item.onClick}>

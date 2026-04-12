@@ -19,6 +19,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+@layer base {
+  body, .bg-default, .bg-muted, .bg-subtle, .bg-brand-default, .bg-brand-muted {
+    background-image: 
+      repeating-linear-gradient(45deg, rgba(0,0,0,0.15) 0px, rgba(0,0,0,0.15) 1px, transparent 1px, transparent 2px),
+      repeating-linear-gradient(135deg, rgba(0,0,0,0.15) 0px, rgba(0,0,0,0.15) 1px, transparent 1px, transparent 2px) !important;
+  }
+}
+
 /*
   Desktop App specific CSS
     https://docs.todesktop.com/

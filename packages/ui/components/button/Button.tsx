@@ -50,102 +50,53 @@ export const buttonClasses = cva(
       },
       color: {
         primary: [
-          // Base colors
-          "bg-brand-default",
-          "text-brand",
-          // Hover state
-          "not-disabled:hover:bg-brand-emphasis",
-          // Focus state
+          "text-white",
+          "bg-[linear-gradient(to_bottom,#1e84fd,#0060e0)]",
+          "border border-[#0050c0]",
+          "disabled:opacity-50 disabled:bg-none disabled:bg-[#8e8e93] disabled:border-[#636366] disabled:shadow-none",
           "focus-visible:outline-none",
           "focus-visible:ring-0",
-          "focus-visible:shadow-button-solid-brand-focused",
-          // Border
-          "border border-brand-default",
-          // Disabled
-          "disabled:opacity-30",
-          // Shadows and effects
-          "shadow-button-solid-brand-default",
-          "not-disabled:active:shadow-button-solid-brand-active",
-          "not-disabled:hover:shadow-button-solid-brand-hover",
-          "transition-shadow",
-          "transition-transform",
-          "duration-100",
+          "shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_2px_4px_rgba(0,0,0,0.4)]",
+          "not-disabled:active:shadow-[inset_0_2px_4px_rgba(0,0,0,0.4)]",
+          "not-disabled:active:bg-[linear-gradient(to_bottom,#0060e0,#1e84fd)]",
         ],
 
         secondary: [
-          // Base colors and border
-          "bg-default",
-          "text-default",
-          "border",
-          "border-default",
-          // Hover state
-          "not-disabled:hover:bg-cal-muted",
-          "not-disabled:hover:text-emphasis",
-          // Disabled
-          "disabled:opacity-30",
-          // Focus state
-          "focus-visible:bg-subtle",
+          "text-[#333]",
+          "bg-[linear-gradient(to_bottom,#f4f4f4,#d0d0d0)]",
+          "border border-[#a0a0a0]",
+          "disabled:opacity-50 disabled:bg-none disabled:bg-[#d0d0d0] disabled:border-[#a0a0a0] disabled:shadow-none",
           "focus-visible:outline-none",
           "focus-visible:ring-0",
-          "focus-visible:shadow-outline-gray-focused",
-          // Shadows and effects
-          "shadow-outline-gray-rested",
-          "not-disabled:hover:shadow-outline-gray-hover",
-          "not-disabled:active:shadow-outline-gray-active",
-          "transition-shadow",
-          "duration-200",
+          "shadow-[inset_0_1px_0_rgba(255,255,255,0.8),0_2px_4px_rgba(0,0,0,0.2)]",
+          "not-disabled:active:shadow-[inset_0_2px_4px_rgba(0,0,0,0.2)]",
+          "not-disabled:active:bg-[linear-gradient(to_bottom,#d0d0d0,#f4f4f4)]",
         ],
 
         minimal: [
-          // Base color
           "text-subtle",
+          "bg-transparent",
           "border border-transparent",
-          // Hover
-          "not-disabled:hover:bg-subtle",
-          "not-disabled:hover:text-emphasis",
-          "not-disabled:hover:border-subtle hover:border",
-          // Disabled
-          "disabled:opacity-30",
-          // Focus
-          "focus-visible:bg-subtle",
+          "not-disabled:hover:bg-[linear-gradient(to_bottom,#f4f4f4,#d0d0d0)]",
+          "not-disabled:hover:border-[#a0a0a0]",
+          "not-disabled:hover:shadow-[inset_0_1px_0_rgba(255,255,255,0.8),0_2px_4px_rgba(0,0,0,0.2)]",
+          "not-disabled:active:shadow-[inset_0_2px_4px_rgba(0,0,0,0.2)]",
+          "not-disabled:active:bg-[linear-gradient(to_bottom,#d0d0d0,#f4f4f4)]",
+          "disabled:opacity-50 disabled:bg-transparent disabled:border-transparent disabled:shadow-none",
           "focus-visible:outline-none",
           "focus-visible:ring-0",
-          "focus-visible:border-subtle",
-          "focus-visible:shadow-button-outline-gray-focused",
-
-          // Shadows and effects
-          "not-disabled:active:shadow-outline-gray-active",
-          "transition-shadow",
-          "duration-200",
         ],
 
         destructive: [
-          // Base colors and border
-          "border",
-          "border-default",
-          "text-error",
-          // Hover state
-          "dark:hover:text-red-400",
-          "hover:border-semantic-error",
-          "hover:bg-error",
-          // Focus state
-          "focus-visible:text-red-700",
-          "focus-visible:bg-error",
+          "text-white",
+          "bg-[linear-gradient(to_bottom,#f46267,#d32f2f)]",
+          "border border-[#b71c1c]",
+          "disabled:opacity-50 disabled:bg-none disabled:bg-[#8e8e93] disabled:border-[#636366] disabled:shadow-none",
           "focus-visible:outline-none",
           "focus-visible:ring-0",
-          "focus-visible:shadow-button-outline-red-focused",
-          // Disabled state
-          "disabled:bg-red-100",
-          "disabled:border-red-200",
-          "disabled:text-red-700",
-          "disabled:hover:border-red-200",
-          "disabled:opacity-30",
-          // Shadows and effects
-          "shadow-outline-red-rested",
-          "not-disabled:hover:shadow-outline-red-hover",
-          "not-disabled:active:shadow-outline-red-active",
-          "transition-shadow",
-          "duration-200",
+          "shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_2px_4px_rgba(0,0,0,0.4)]",
+          "not-disabled:active:shadow-[inset_0_2px_4px_rgba(0,0,0,0.4)]",
+          "not-disabled:active:bg-[linear-gradient(to_bottom,#d32f2f,#f46267)]",
         ],
       },
       size: {

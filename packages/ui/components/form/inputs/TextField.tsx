@@ -14,28 +14,26 @@ import type { InputFieldProps, InputProps } from "./types";
 export const inputStyles = cva(
   [
     // Base styles
-    "rounded-[10px] border",
+    "rounded-[6px] border border-[#aaaaaa]",
     "leading-none font-normal",
 
     // Colors
-    "bg-default",
-    "border-default",
-    "text-default",
-    "placeholder:text-muted",
-
-    // States
-    "hover:border-emphasis",
-    "focus:border-emphasis",
-    "focus:ring-0",
-    "focus:shadow-outline-gray-focused",
-
-    // Disabled state
-    "disabled:bg-subtle",
-    "disabled:hover:border-default",
-    "disabled:cursor-not-allowed",
+    "bg-[linear-gradient(to_bottom,#d0d0d0,#e8e8e8)]",
+    "text-[#1a1a1a]",
+    "placeholder:text-[#888888]",
 
     // Shadow
-    "shadow-outline-gray-rested",
+    "shadow-[inset_0_2px_4px_rgba(0,0,0,0.3),inset_0_1px_1px_rgba(0,0,0,0.2)]",
+
+    // States
+    "focus:border-[#147EFB]",
+    "focus:outline-none focus:ring-0",
+    "focus:shadow-[0_0_0_3px_rgba(20,126,251,0.3),inset_0_2px_4px_rgba(0,0,0,0.3),inset_0_1px_1px_rgba(0,0,0,0.2)]",
+
+    // Disabled state
+    "disabled:bg-[#e0e0e0] disabled:bg-none disabled:shadow-none",
+    "disabled:hover:border-[#aaaaaa]",
+    "disabled:cursor-not-allowed",
 
     // Transitions
     "transition-all",
@@ -159,8 +157,8 @@ export const InputField = forwardRef<HTMLInputElement, InputFieldProps>(function
           className={classNames(
             inputStyles({ size }),
             "group relative mb-1 flex min-w-0 items-center gap-1",
-            "focus-within:shadow-outline-gray-focused focus-within:border-emphasis",
-            "[&:has(:disabled)]:bg-subtle [&:has(:disabled)]:hover:border-default [&:has(:disabled)]:cursor-not-allowed",
+            "focus-within:border-[#147EFB] focus-within:shadow-[0_0_0_3px_rgba(20,126,251,0.3),inset_0_2px_4px_rgba(0,0,0,0.3),inset_0_1px_1px_rgba(0,0,0,0.2)]",
+            "[&:has(:disabled)]:bg-[#e0e0e0] [&:has(:disabled)]:bg-none [&:has(:disabled)]:shadow-none [&:has(:disabled)]:hover:border-[#aaaaaa] [&:has(:disabled)]:cursor-not-allowed",
             inputIsFullWidth && "w-full"
           )}>
           {addOnLeading && (
@@ -179,8 +177,8 @@ export const InputField = forwardRef<HTMLInputElement, InputFieldProps>(function
             placeholder={placeholder}
             className={classNames(
               "w-full min-w-0 truncate border-0 bg-transparent focus:outline-none focus:ring-0",
-              "text-default rounded-lg text-sm font-medium leading-none",
-              "placeholder:text-muted disabled:cursor-not-allowed disabled:bg-transparent",
+              "text-[#1a1a1a] rounded-[6px] text-sm font-medium leading-none",
+              "placeholder:text-[#888888] disabled:cursor-not-allowed disabled:bg-transparent",
               addOnLeading && "rounded-none pl-0.5 pr-0",
               addOnSuffix && "pl-0",
               className
@@ -227,8 +225,8 @@ export const InputField = forwardRef<HTMLInputElement, InputFieldProps>(function
           size={size}
           className={classNames(
             "w-full min-w-0 truncate focus:outline-none focus:ring-0",
-            "text-default rounded-lg text-sm font-medium leading-none",
-            "placeholder:text-muted disabled:cursor-not-allowed",
+            "text-[#1a1a1a] rounded-[6px] text-sm font-medium leading-none",
+            "placeholder:text-[#888888] disabled:cursor-not-allowed",
             addOnLeading && "rounded-none pl-0.5 pr-0",
             addOnSuffix && !addOnLeading && "pl-0.5",
             className

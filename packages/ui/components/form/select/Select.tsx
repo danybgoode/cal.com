@@ -66,7 +66,7 @@ export const Select = <
             state.isSelected && "bg-emphasis text-default",
             innerClassNames?.option
           ),
-        placeholder: (state) => cx("text-muted", state.isFocused && variant !== "checkbox" && "hidden"),
+        placeholder: (state) => cx("text-[#888888]", state.isFocused && variant !== "checkbox" && "hidden"),
         dropdownIndicator: () => cx("text-default", "w-4 h-4", "flex items-center justify-center "),
         control: (state) =>
           cx(
@@ -80,14 +80,14 @@ export const Select = <
               : size === "sm"
               ? "h-7 px-2 py-0.5"
               : "h-8 px-3 py-1",
-            state.isDisabled && "bg-subtle !cursor-not-allowed !pointer-events-auto hover:border-subtle",
-            "rounded-[10px]",
-            "[&:focus-within]:border-emphasis [&:focus-within]:shadow-outline-gray-focused focus-within:ring-0 flex! **:[input]:leading-none text-sm",
+            state.isDisabled && "bg-[#e0e0e0] bg-none !cursor-not-allowed !pointer-events-auto hover:border-[#aaaaaa]",
+            "rounded-[6px]",
+            "[&:focus-within]:border-[#147EFB] [&:focus-within]:shadow-[0_0_0_3px_rgba(20,126,251,0.3),inset_0_2px_4px_rgba(0,0,0,0.3),inset_0_1px_1px_rgba(0,0,0,0.2)] focus-within:ring-0 flex! **:[input]:leading-none text-sm",
             innerClassNames?.control
           ),
-        singleValue: () => cx("text-default placeholder:text-muted", innerClassNames?.singleValue),
+        singleValue: () => cx("text-[#1a1a1a] placeholder:text-[#888888]", innerClassNames?.singleValue),
         valueContainer: () =>
-          cx("text-default placeholder:text-muted flex gap-1", innerClassNames?.valueContainer),
+          cx("text-[#1a1a1a] placeholder:text-[#888888] flex gap-1", innerClassNames?.valueContainer),
         multiValue: () =>
           cx(
             "font-medium inline-flex items-center justify-center rounded bg-emphasis text-emphasis leading-none text-xs",
