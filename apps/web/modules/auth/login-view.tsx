@@ -203,7 +203,7 @@ export default function Login({
         <div className="w-full rounded-xl border border-subtle bg-default p-10 shadow-sm">
           {/* Logo */}
           <div className="mb-2 text-center">
-            <h1 className="font-cal text-xl font-bold text-emphasis">Cal.com</h1>
+            
           </div>
 
           {/* Heading */}
@@ -253,7 +253,7 @@ export default function Login({
                 </div>
 
                 {/* Divider */}
-                <div className="my-6 flex items-center gap-4">
+                <div className="my-6 hidden items-center gap-4">
                   <Separator className="flex-1" />
                   <span className="text-sm text-zinc-400">{t("or").toLowerCase()}</span>
                   <Separator className="flex-1" />
@@ -265,7 +265,7 @@ export default function Login({
               <input defaultValue={csrfToken || undefined} type="hidden" hidden {...register("csrfToken")} />
 
               {!twoFactorRequired && (
-                <div className="space-y-6">
+                <div className="space-y-6 hidden">
                   {/* Email Field */}
                   <Field>
                     <FieldLabel>{t("email")}</FieldLabel>
@@ -332,7 +332,7 @@ export default function Login({
               <Button
                 type="submit"
                 variant="outline"
-                className="mt-8 w-full"
+                className={`mt-8 w-full ${!twoFactorRequired ? "hidden" : ""}`}
                 disabled={formState.isSubmitting}>
                 {twoFactorRequired ? t("submit") : t("continue")}
               </Button>

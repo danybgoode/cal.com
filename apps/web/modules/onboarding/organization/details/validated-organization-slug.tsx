@@ -86,7 +86,6 @@ export function ValidatedOrganizationSlug({
             {validationState === "checking" && (
               <LoaderIcon className="text-subtle h-3 w-3 animate-spin" />
             )}
-            <span className="text-subtle text-sm">.cal.com</span>
           </div>
         }
         className={classNames(validationState === "taken" ? "border-error" : "")}

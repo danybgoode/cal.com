@@ -10,7 +10,7 @@ import Forms from "../apps/routing-forms/forms/[[...pages]]/Forms";
 
 const generateMetadata = async () => {
   return await _generateMetadata(
-    (t) => `${t("routing_forms")} | Cal.com Forms`,
+    (t) => `${t("routing_forms")}`,
     () => "",
     undefined,
     undefined,

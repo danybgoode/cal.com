@@ -185,26 +185,13 @@ export function AvailabilityList({ availabilities }: AvailabilityListProps) {
 type AvailabilityCTAProps = {
   canViewTeamAvailability: boolean;
 };
-export const AvailabilityCTA = ({ canViewTeamAvailability }: AvailabilityCTAProps) => {
+export const AvailabilityCTA = ({ canViewTeamAvailability: _canViewTeamAvailability }: AvailabilityCTAProps) => {
   const searchParams = useCompatSearchParams();
   const router = useRouter();
   const pathname = usePathname();
   const { t } = useLocale();
 
-  const toggleGroupOptions = [
-    { value: "mine", label: t("my_availability") },
-    ...(canViewTeamAvailability
-      ? [
-          {
-            value: "team",
-            label: t("team_availability"),
-            onClick: () => {
-              posthog.capture("team_availability_toggle_clicked");
-            },
-          },
-        ]
-      : []),
-  ];
+  const toggleGroupOptions = [{ value: "mine", label: t("my_availability") }];
 
   // Get a new searchParams string by merging the current
   // searchParams with a provided key/value pair

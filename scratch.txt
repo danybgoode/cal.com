@@ -1,0 +1,256 @@
+apps/web/app/(use-page-wrapper)/insights/UpgradeTipWrapper.tsx:            <Button color="minimal" href="https://go.cal.com/insights" target="_blank">
+apps/web/app/(use-page-wrapper)/settings/(settings-layout)/organizations/admin-api/page.tsx:  redirect("https://cal.com/docs/api-reference/v2/introduction");
+apps/web/app/(use-page-wrapper)/settings/(settings-layout)/SettingsLayoutAppDirClient.tsx:          href: "https://cal.com/docs/api-reference/v2/introduction",
+apps/web/app/(use-page-wrapper)/settings/(settings-layout)/SettingsLayoutAppDirClient.tsx:          href: "https://cal.com/docs/api-reference/v2/introduction",
+apps/web/app/(use-page-wrapper)/(main-nav)/booking/[uid]/logs/page.tsx:// It partially matches the figma design - https://www.figma.com/design/wleA2SR6rn60EK7ORxAfMy/Cal.com-New-Features?node-id=5641-6732&p=f
+apps/web/app/(use-page-wrapper)/refer/page.tsx:  title: "Cal.com referral program - Earn money by sharing your link",
+apps/web/app/(use-page-wrapper)/refer/page.tsx:    "Earn 20% recurring commissions for a full year by referring others to Cal.com, while giving your referrals 20% off for 12 months. Share your link and start earning today!",
+apps/web/app/(use-page-wrapper)/routing/page.tsx:    (t) => `${t("routing_forms")} | Cal.com Forms`,
+apps/web/app/(use-page-wrapper)/apps/routing-forms/forms/[[...pages]]/page.tsx:    (t) => `${t("routing_forms")} | Cal.com Forms`,
+apps/web/app/(use-page-wrapper)/apps/routing-forms/[...pages]/FormEdit.tsx:                  href="https://cal.com/help/routing/connect-routing-form-to-booking-questions"
+apps/web/app/(use-page-wrapper)/apps/routing-forms/[...pages]/page.tsx:    (t) => (mainPage === "routing-link" ? `Form | Cal.com Forms` : `${t("routing_forms")} | Cal.com Forms`),
+apps/web/app/api/webhook/app-credential/route.ts:  // UserId of the cal.com user
+apps/web/app/api/auth/signup/handlers/selfHostedHandler.ts:          { message: "Sign up from https://cal.com/signup to claim your premium username" },
+apps/web/app/api/logo/route.ts:      // if not cal.com
+apps/web/app/api/logo/route.ts:  // Resolve all icon types to team logos, falling back to Cal.com defaults.
+apps/web/app/api/availability/calendar/route.ts:// TODO: It doesn't seem to be used from within the app. It is possible that someone outside Cal.com is using this GET endpoint
+apps/web/server/lib/auth/sso/[provider]/getServerSideProps.tsx:    cancel_url: process.env.NEXT_PUBLIC_WEBAPP_URL || "https://app.cal.com",
+apps/web/playwright/organization/booking.e2e.ts:      // This is the most closest to the actual user flow as org1.cal.com maps to /org/orgSlug
+apps/web/playwright/organization/organization-invitation.e2e.ts:        `${org.name}'s admin invited you to join the organization ${org.name} on Cal.com`,
+apps/web/playwright/organization/organization-invitation.e2e.ts:        `${team.name}'s admin invited you to join the team ${team.name} of organization ${org.name} on Cal.com`,
+apps/web/playwright/organization/organization-invitation.e2e.ts:        `${org.name}'s admin invited you to join the organization ${org.name} on Cal.com`,
+apps/web/playwright/organization/organization-invitation.e2e.ts:        `${team.name}'s admin invited you to join the team ${team.name} of organization ${org.name} on Cal.com`,
+apps/web/playwright/i18n-routing.e2e.ts:// We load different translations based on the browser locale or Cal.com User settings
+apps/web/playwright/change-username.e2e.ts:  new URL(WEBAPP_URL).hostname.endsWith(".cal.dev") || !!new URL(WEBAPP_URL).hostname.endsWith(".cal.com")
+apps/web/playwright/event-types.e2e.ts:        const testUrl2 = "https://cal.com/ai";
+apps/web/playwright/team/team-invitation.e2e.ts:        `${team.name}'s admin invited you to join the team ${team.name} on Cal.com`,
+apps/web/playwright/team/team-invitation.e2e.ts:        `${teamOwner.name} invited you to join the team ${team.name} on Cal.com`
+apps/web/playwright/team/team-invitation.e2e.ts:        `${teamOwner.name} invited you to join the team ${team.name} on Cal.com`,
+apps/web/playwright/team/team-invitation.e2e.ts:        `${teamOwner.name} invited you to join the team ${team.name} on Cal.com`,
+apps/web/playwright/oauth-provider.e2e.ts:    await expect(page.getByRole("heading", { name: "Cal.com" })).toBeVisible();
+apps/web/playwright/webhook.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/webhook.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/signup.e2e.ts:        `${team.name}'s admin invited you to join the team ${team.name} on Cal.com`,
+apps/web/playwright/fixtures/regularBookings.ts:      await page.getByTestId("external-redirect-url").fill("https://cal.com");
+apps/web/playwright/fixtures/embeds.ts:              // Filter for Cal.com embed messages
+apps/web/playwright/fixtures/bookings.ts:          iCalUID: `${uid}@cal.com`,
+apps/web/playwright/overlay-calendar.e2e.ts://   test("Continue with Cal.com flow", async ({ page, users }) => {
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John Third", email: "third+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John Third", email: "third+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      'p[data-testid="attendee-email-first+seats@cal.com"]'
+apps/web/playwright/booking-seats.e2e.ts:      'p[data-testid="attendee-email-second+seats@cal.com"]'
+apps/web/playwright/booking-seats.e2e.ts:    const notFoundSecondAttendee = await page.locator('p[data-testid="attendee-email-second+seats@cal.com"]');
+apps/web/playwright/booking-seats.e2e.ts:    const foundFirstAttendee = await page.locator('p[data-testid="attendee-email-first+seats@cal.com"]');
+apps/web/playwright/booking-seats.e2e.ts:    const foundSecondAttendee = await page.locator('p[data-testid="attendee-email-second+seats@cal.com"]');
+apps/web/playwright/booking-seats.e2e.ts:      .locator('p[data-testid="attendee-email-first+seats@cal.com"]')
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John Third", email: "third+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John Third", email: "third+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "John First", email: "first+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      { name: "Jane Second", email: "second+seats@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/booking-seats.e2e.ts:      email: "second+seats@cal.com",
+apps/web/playwright/booking-seats.e2e.ts:    expect(email).toBe("second+seats@cal.com");
+apps/web/playwright/bookings-list.e2e.ts:          { name: "First", email: "first@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Second", email: "second@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Third", email: "third@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Second", email: "second@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Third", email: "third@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "First", email: "first@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Second", email: "second@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Third", email: "third@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          message: "first@cal.com marked as no-show",
+apps/web/playwright/bookings-list.e2e.ts:          attendees: [{ email: "first@cal.com", noShow: true }],
+apps/web/playwright/bookings-list.e2e.ts:          { name: "First", email: "first@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Second", email: "second@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Third", email: "third@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Fourth", email: "fourth@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "First Guest", email: "first@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Second Guest", email: "second@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          { name: "Third Guest", email: "third@cal.com", timeZone: "Europe/Berlin" },
+apps/web/playwright/bookings-list.e2e.ts:          message: "first@cal.com marked as no-show",
+apps/web/playwright/bookings-list.e2e.ts:          attendees: [{ email: "first@cal.com", noShow: true }],
+apps/web/components/settings/platform/dashboard/oauth-clients-list/index.tsx:            Connect your platform to cal.com with OAuth
+apps/web/components/settings/platform/dashboard/oauth-clients-list/index.tsx:          description="OAuth clients facilitate access to Cal.com on behalf of users"
+apps/web/components/settings/platform/dashboard/NoPlatformPlan.tsx:            href="https://cal.com/platform/pricing"
+apps/web/components/settings/platform/dashboard/NoPlatformPlan.tsx:            href="https://cal.com/sales"
+apps/web/components/settings/platform/platformUtils.ts:      "Your essential package with sophisticated support, hosted platform APIs, Cal.com Atoms (React components) and more.",
+apps/web/components/settings/platform/pricing/platform-pricing/index.tsx:      return router.push("https://go.cal.com/quote");
+apps/web/components/EnterprisePage.tsx:                <Button color="primary" href="https://go.cal.com/quote" target="_blank">
+apps/web/components/EnterprisePage.tsx:                <Button color="minimal" href="https://cal.com/enterprise" target="_blank">
+apps/web/components/setup/ChooseLicense.tsx:          <Link href="https://cal.com/sales" target="_blank">
+apps/web/components/setup/ChooseLicense.tsx:              <p className="text-subtle">Build on top of Cal.com</p>
+apps/web/components/setup/EnterpriseLicense.tsx:            href="https://go.cal.com/get-license"
+apps/web/components/setup/LicenseSelection.tsx:                href="https://go.cal.com/self-hosted"
+apps/web/components/PageWrapper.tsx:        // Set canonical to https://cal.com or self-hosted URL
+apps/web/components/PageWrapper.tsx:            ? buildCanonical({ path, origin: getCalcomUrl() }) // cal.com & .dev
+apps/web/components/error/error-page.tsx:          <Button href="mailto:support@cal.com">Contact Support</Button>
+apps/web/components/apps/alby/Setup.tsx:      user_agent: "cal.com",
+apps/web/components/apps/alby/Setup.tsx:      description: "Cal.com",
+apps/web/components/apps/routing-forms/FormSettingsSlideover.tsx:                href={`https://i.cal.com/support/routing-support-session?email=${encodeURIComponent(
+apps/web/getNextjsOrgRewriteConfig.ts: * app.cal.com -> app
+apps/web/getNextjsOrgRewriteConfig.ts: * app.company.cal.com -> app
+apps/web/getNextjsOrgRewriteConfig.ts:// For app.cal.com, it will match all domains that are not starting with "app". Technically we would want to match domains like acme.cal.com, dunder.cal.com and not app.cal.com
+apps/web/lib/settings/platform/utils.ts:      "Your essential package with sophisticated support, hosted platform APIs, Cal.com Atoms (React components) and more.",
+apps/web/lib/settings/platform/utils.ts:      href: "https://experts.cal.com",
+apps/web/lib/settings/platform/utils.ts:      "Our Platform Starter Kit is being used in production by Cal.com itself. You can find the ready-to-rock source code on GitHub.",
+apps/web/lib/settings/platform/utils.ts:      href: "https://i.cal.com/platform",
+apps/web/lib/settings/platform/utils.ts:      href: "https://github.com/calcom/cal.com/issues/new?template=platform.md",
+apps/web/lib/handleOrgRedirect.ts: * - User "john87" is added to organization "acme" and his username in the organization is "john". So, cal.com/john87 is redirected to cal.com/john
+apps/web/lib/handleOrgRedirect.ts: * - Team "acme-sales" is added to organization "acme" and its slug in the organization is "sales". So, cal.com/acme-sales is redirected to cal.com/sales
+apps/web/lib/app-providers.tsx: * - Embeds using the same namespace but showing different cal.com links with different themes
+apps/web/lib/app-providers.tsx: * - Embeds using the same namespace and showing same cal.com links with different themes(Different theme is possible for same cal.com link in case of embed because of theme config available in embed)
+apps/web/lib/signup/getServerSideProps.tsx:      message: "Redirect URL must start with 'cal.com'",
+apps/web/lib/csp.ts:  // We add WEBAPP_URL to img-src because of booking pages, which end up loading images from app.cal.com on cal.com
+apps/web/lib/csp.ts:	  child-src app.cal.com;
+apps/web/lib/csp.ts:    } app.cal.com;
+apps/web/lib/team/[slug]/getServerSideProps.tsx:  // when this is not on a Cal.com page we don't auto redirect -
+apps/web/lib/hooks/useIsBookingPage.ts:// app.cal.com/rick is a booking page but useIsBookingPage won't return true. This is because all unregistered router in Next.js could technically be a booking page throw catch all routes.
+apps/web/lib/getThemeProviderProps.ts: * - Embeds using the same namespace but showing different cal.com links with different themes
+apps/web/lib/getThemeProviderProps.ts: * - Embeds using the same namespace and showing same cal.com links with different themes(Different theme is possible for same cal.com link in case of embed because of theme config available in embed)
+apps/web/lib/d/[link]/[slug]/getServerSideProps.tsx:    // e.g. http://app.cal.com/d/sgdthj8mu4nsLNTYi3fW2p/demo -> should redirect to -> http://acme.cal.com/d/sgdthj8mu4nsLNTYi3fW2p/demo and not to http://acme.cal.com/john/demo(which exposes the real path to book the user for any other events)
+apps/web/pagesAndRewritePaths.ts:  // We don't allow all dashboard route names to be used as slug because people are probably accustomed to access links like acme.cal.com/workflows, acme.cal.com/event-types etc.
+apps/web/pagesAndRewritePaths.ts:  // "app" is reserved for the Cal.com Companion landing page served by Framer at cal.com/app.
+apps/web/pagesAndRewritePaths.ts:  // The browser extension redirects users to cal.com/app when clicked on restricted pages (like chrome://newtab).
+apps/web/modules/insights/views/insights-routing-view.tsx:              href="mailto:updates@cal.com?subject=Feature%20Request%3A%20More%20Analytics&body=Hey%20Cal.com%20Team%2C%20I%20love%20the%20analytics%20page%20but%20I%20am%20looking%20for%20...">
+apps/web/modules/insights/views/insights-view.tsx:            href="mailto:updates@cal.com?subject=Feature%20Request%3A%20More%20Analytics&body=Hey%20Cal.com%20Team%2C%20I%20love%20the%20analytics%20page%20but%20I%20am%20looking%20for%20...">
+apps/web/modules/settings/security/compliance/compliance-documents.ts:    source: { type: "url", url: "https://go.cal.com/dpa" },
+apps/web/modules/settings/my-account/profile-view.tsx:    if (process.env.NEXT_PUBLIC_WEBAPP_URL === "https://app.cal.com") {
+apps/web/modules/settings/teams/new/invite/email/team-invite-email-view.tsx:                  emailPlaceholder="rick@cal.com"
+apps/web/modules/settings/billing/components/BillingCredits.tsx:            href="https://cal.com/help/billing-and-usage/messaging-credits"
+apps/web/modules/upgrade/upgrade-view.tsx:            buttonRaw={<Button href="mailto:support@cal.com">{t("contact_support")}</Button>}
+apps/web/modules/embed/components/Embed.tsx:                window.open("https://cal.com/help/routing/headless-routing", "_blank");
+apps/web/modules/embed/components/Embed.tsx:              <span> Cal.com</span>
+apps/web/modules/bookings/components/OverlayCalendar/OverlayCalendarSettingsModal.tsx:                  src={isPlatform ? `https://app.cal.com${item.integration.logo}` : item.integration.logo}
+apps/web/modules/bookings/views/bookings-single-view.tsx:                          <a href="https://cal.com/signup">
+apps/web/modules/bookings/views/bookings-single-view.tsx:                              router.push(`https://cal.com/signup?email=${target.email.value}`);
+apps/web/modules/bookings/views/bookings-single-view.tsx:                              placeholder="rick.astley@cal.com"
+apps/web/modules/bookings/views/bookings-single-view.tsx:                          href="https://cal.com/blog/google-s-new-spam-policy-may-be-affecting-your-invitations"
+apps/web/modules/auth/verify-email-view.tsx:    href: "https://mail.yahoo.com/d/search?p=Cal.com",
+apps/web/modules/auth/verify-view.tsx:    callbackUrl: WEBAPP_URL || "https://app.cal.com",
+apps/web/modules/auth/sso/direct-view.tsx:// Accessible only on self-hosted Cal.com instances.
+apps/web/modules/auth/login-view.tsx:            <h1 className="font-cal text-xl font-bold text-emphasis">Cal.com</h1>
+apps/web/modules/timezone-buddy/components/AvailabilitySliderTable.tsx:            <Button color="minimal" href="https://go.cal.com/teams-video" target="_blank">
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:              href="https://cal.com/help/event-types/booking-questions"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                    href="https://cal.com/help/event-types/disable-canceling-rescheduling#disable-cancelling"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                href="https://cal.com/help/event-types/hide-notes"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                    href="https://cal.com/help/event-types/private-links"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                  href="https://cal.com/help/event-types/offer-seats"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                href="https://cal.com/help/event-types/hideorganizersemail#hide-organizers-email"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                  href="https://cal.com/help/event-types/timezone-lock"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                href="https://cal.com/help/event-types/allow-rescheduling"
+apps/web/modules/event-types/components/tabs/advanced/EventAdvancedTab.tsx:                  href="https://cal.com/help/event-types/optimized-slots#optimized-slots"
+apps/web/modules/event-types/components/tabs/advanced/DisableReschedulingController.tsx:                  href="https://cal.com/help/event-types/disable-canceling-rescheduling#disable-rescheduling"
+apps/web/modules/event-types/components/tabs/advanced/RequiresConfirmationController.tsx:                  href="https://cal.com/help/event-types/how-to-requires"
+apps/web/modules/event-types/components/tabs/advanced/FormBuilder.tsx:                  href="https://cal.com/help/event-types/booking-questions"
+apps/web/modules/event-types/components/tabs/assignment/EventTeamAssignmentTab.tsx:        href="https://cal.com/docs/enterprise-features/teams/round-robin-scheduling#fixed-hosts">
+apps/web/modules/event-types/components/tabs/assignment/EventTeamAssignmentTab.tsx:                href="https://cal.com/help/event-types/round-robin"
+apps/web/modules/event-types/components/tabs/ai/AIEventController.tsx:          <Link className="underline" href="https://cal.com/docs">
+apps/web/modules/event-types/components/EditWeightsForAllTeamMembers.tsx:                      href="https://cal.com/docs/enterprise-features/teams/round-robin-scheduling#weights">
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  ios: "https://go.cal.com/iOS",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  android: "https://go.cal.com/android",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  chrome: "https://go.cal.com/chrome",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  safari: "https://go.cal.com/safari",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  firefox: "https://go.cal.com/firefox",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  edge: "https://go.cal.com/edge",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  macos: "https://cal.com/download",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  windows: "https://cal.com/download",
+apps/web/modules/shell/user-dropdown/UserDropdown.tsx:  linux: "https://cal.com/download",
+apps/web/modules/shell/Kbar.tsx:  const helpUrl = `https://cal.com/help/welcome?search=${encodeURIComponent(searchQuery)}`;
+apps/web/modules/shell/navigation/Navigation.tsx:    href: "https://docs.cal.com/docs/platform",
+apps/web/modules/shell/navigation/Navigation.tsx:    href: "https://api.cal.com/v2/docs#/",
+apps/web/modules/shell/navigation/Navigation.tsx:    href: "https://docs.cal.com/docs/platform#atoms",
+apps/web/modules/shell/navigation/Navigation.tsx:    href: "https://docs.cal.com/docs/platform/faq",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/rbac-video",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/embed-video",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/embed-video",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/paid-booking",
+apps/web/modules/shell/Tips.tsx:      description: "Charge for your time with Cal.com's paid bookings",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/paid-booking",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/instant-meetings-video",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/instant-meetings-video",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/custom-attributes",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/custom-attributes",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/ooo-video",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/ooo-video",
+apps/web/modules/shell/Tips.tsx:      thumbnailUrl: "https://cal.com/og-image-cal-ai.jpg",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/cal-ai",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/cal-ai",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/insights",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/insights",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/video",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/video",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/round-robin",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/round-robin",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/workflows",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/workflows",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/routing-forms",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/routing-forms",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/recurring-video",
+apps/web/modules/shell/Tips.tsx:      href: "https://go.cal.com/recurring-video",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/payments-video",
+apps/web/modules/shell/Tips.tsx:      description: "Charge for your time with Cal.com's Stripe App",
+apps/web/modules/shell/Tips.tsx:      href: "https://app.cal.com/apps/stripe",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/confirmation-video",
+apps/web/modules/shell/Tips.tsx:      href: "https://cal.com/resources/feature/opt-in",
+apps/web/modules/shell/Tips.tsx:      mediaLink: "https://go.cal.com/teams-video",
+apps/web/modules/shell/Tips.tsx:      href: "https://cal.com/teams",
+apps/web/modules/shell/components/GatedFeaturesModal.tsx:    learnMoreUrl: "https://cal.com/enterprise",
+apps/web/modules/shell/components/WelcomeToCalcomModal.tsx:            href="https://cal.com/docs"
+apps/web/modules/ee/organizations/components/WelcomeToOrganizationsModal.tsx:            href="https://cal.com/docs/organizations"
+apps/web/modules/ee/workflows/components/agent-configuration/components/dialogs/ImportNumberDialog.tsx:                  href="https://cal.com/help/importing/import-numbers"
+apps/web/modules/ee/workflows/components/agent-configuration/AgentConfigurationSheet.tsx://                   {t("API Key (Cal.com)")}
+apps/web/modules/ee/workflows/components/agent-configuration/AgentConfigurationSheet.tsx://                   placeholder={t("Enter Cal.com API key")}
+apps/web/modules/ee/workflows/components/agent-configuration/AgentConfigurationSheet.tsx://                   {t("Event Type ID (Cal.com)")}
+apps/web/modules/ee/workflows/components/agent-configuration/AgentConfigurationSheet.tsx://                 <p className="mt-1 text-xs text-subtle">{t("Required for Cal.com calendar integration")}</p>
+apps/web/modules/ee/api-keys/components/ApiKeyDialogForm.tsx:                  href="https://cal.com/integrate"
+apps/web/modules/ee/common/components/PoweredBy.tsx:        {APP_NAME === "Cal.com" || !hasValidLicense ? (
+apps/web/modules/ee/common/components/PoweredBy.tsx:              alt="Cal.com Logo"
+apps/web/modules/ee/common/components/LicenseRequired.tsx:                <a className="underline" href="https://go.cal.com/get-license">
+apps/web/modules/ee/common/components/LicenseRequired.tsx:            <Button color="secondary" href="https://go.cal.com/get-license">
+apps/web/modules/ee/teams/components/TeamList.tsx:                      "Right now, team member URLs are all over the place. Get a beautiful link and turn every email address into a scheduling link: anna@acme.com → acme.cal.com/anna"
+apps/web/modules/ee/teams/components/TeamList.tsx:                      href: "https://go.cal.com/quote",
+apps/web/modules/blocklist/components/BlockedEntriesTable.tsx:                      window.open("https://cal.com/help/security/blocklist", "_blank", "noopener,noreferrer")
+apps/web/modules/team/team-view.tsx:// 2. / (when on org domain e.g. http://calcom.cal.com/. This is through a rewrite from next.config.js)
+apps/web/modules/signup-view.tsx:              refer: "refer.cal.com",
+apps/web/modules/signup-view.tsx:                              currentUrl.hostname = currentUrl.hostname.replace("cal.com", "cal.eu");
+apps/web/modules/signup-view.tsx:                              currentUrl.hostname = currentUrl.hostname.replace("cal.eu", "cal.com");
+apps/web/modules/signup-view.tsx:                      alt="Cal.com was Product of the Day at ProductHunt"
+apps/web/modules/signup-view.tsx:                      alt="Cal.com was Product of the Week at ProductHunt"
+apps/web/modules/signup-view.tsx:                      alt="Cal.com was Product of the Month at ProductHunt"
+apps/web/modules/signup-view.tsx:              <img className="block dark:hidden" src="/mock-event-type-list.svg" alt="Cal.com Booking Page" />
+apps/web/modules/signup-view.tsx:                alt="Cal.com Booking Page"
+apps/web/modules/users/components/UserTable/EditSheet/EditUserForm.tsx: * Ensures that options that are not owned by cal.com are not removed
+apps/web/modules/webhooks/components/WebhookListItem.tsx:                          href={`https://cal.com/docs/developing/guides/automation/webhooks#${webhook.version}`}
+apps/web/modules/apps/components/_storybookData.ts:    publisher: "Cal.com",
+apps/web/modules/apps/components/_storybookData.ts:    url: "https://cal.com/",
+apps/web/modules/apps/components/_storybookData.ts:    email: "help@cal.com",
+apps/web/modules/apps/components/_storybookData.ts:    publisher: "Cal.com",
+apps/web/modules/apps/components/_storybookData.ts:    email: "help@cal.com",
+apps/web/modules/billing/components/UpgradePlanDialog.tsx:                buttonHref="https://cal.com/sales"
+apps/web/modules/billing/upgrade-banners/FullscreenUpgradeBannerForTeamsPage.tsx:        href: "https://cal.com/teams",
+apps/web/modules/billing/upgrade-banners/FullscreenUpgradeBannerForInsightsPage.tsx:        href: "https://cal.com/blog/insight-2-0-calcom-scheduling",
+apps/web/modules/billing/upgrade-banners/FullscreenUpgradeBannerForRolesAndPermissions.tsx:        href: "https://cal.com/blog/role-based-access-control",
+apps/web/modules/billing/upgrade-banners/WideUpgradeBannerForMembers.tsx:        href: "https://cal.com/help/routing/routing-with-attributes",
+apps/web/modules/billing/upgrade-banners/FullscreenUpgradeBannerForRoutingFormPage.tsx:        href: "https://cal.com/routing",
+apps/web/modules/onboarding/organization/details/validated-organization-slug.tsx:            <span className="text-subtle text-sm">.cal.com</span>
+apps/web/modules/onboarding/components/EmailInviteForm.tsx:                  placeholder={emailPlaceholder || `rick@cal.com`}
+apps/web/modules/onboarding/teams/invite/email/team-invite-email-view.tsx:                  emailPlaceholder="rick@cal.com"
+apps/web/pages/router/index.tsx:        <title>{form?.name} | Cal.com Forms</title>
+apps/web/next.config.ts:              value: "cal.com",
+apps/web/next.config.ts:          destination: process.env.NEXT_PUBLIC_WEBAPP_URL || "https://app.cal.com",
+apps/web/next.config.ts:      if (process.env.NEXT_PUBLIC_WEBAPP_URL === "https://app.cal.com") {

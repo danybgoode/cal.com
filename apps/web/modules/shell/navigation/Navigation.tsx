@@ -92,13 +92,7 @@ const getNavigationItems = (
     href: "/more",
     icon: "ellipsis",
   },
-  {
-    name: "routing",
-    href: "/routing",
-    icon: "split",
-    isCurrent: ({ pathname }) => pathname?.startsWith("/routing") ?? false,
-    moreOnMobile: true,
-  },
+
   {
     name: "workflows",
     href: "/workflows",
