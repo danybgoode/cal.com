@@ -49,6 +49,7 @@
     "./components/scrollable": "./components/scrollable/index.ts",
     "./components/sheet": "./components/sheet/index.ts",
     "./components/skeleton": "./components/skeleton/index.ts",
+    "./components/supernav": "./components/supernav/index.ts",
     "./components/table": "./components/table/index.ts",
     "./components/toast": "./components/toast/index.ts",
     "./components/tooltip": "./components/tooltip/index.ts",

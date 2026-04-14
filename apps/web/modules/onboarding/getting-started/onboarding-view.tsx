@@ -146,8 +146,8 @@ export const OnboardingView = ({ userEmail }: OnboardingViewProps) => {
       <OnboardingLayout userEmail={userEmail}>
         {/* Left column - Main content */}
         <OnboardingCard
-          title={t("onboarding_select_plan")}
-          subtitle={t("onboarding_welcome_question")}
+          title="Welcome to Bonsai"
+          subtitle=""
           footer={
             <div className="flex w-full justify-end gap-2">
               <Button
@@ -161,7 +161,9 @@ export const OnboardingView = ({ userEmail }: OnboardingViewProps) => {
             </div>
           }>
           {/* Card */}
-          <div className="bg-cal-muted border-muted relative flex min-h-0 w-full flex-col overflow-hidden rounded-xl border p-1">
+          <div
+            className="bg-cal-muted border-muted relative flex min-h-0 w-full flex-col overflow-hidden rounded-xl border p-1"
+            style={{ display: "none" }}>
             <div className="rounded-inherit flex w-full flex-col items-start overflow-clip">
               {/* Plan options */}
               <RadioAreaGroup.Group

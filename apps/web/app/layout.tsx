@@ -13,6 +13,7 @@ import "../styles/globals.css";
 import { AppRouterI18nProvider } from "./AppRouterI18nProvider";
 import { Providers } from "./providers";
 import { SpeculationRules } from "./SpeculationRules";
+import { SuperNav } from "@calcom/ui/components/supernav";
 
 const interFont = Inter({ subsets: ["latin"], variable: "--font-sans", preload: true, display: "swap" });
 const calFont = localFont({
@@ -148,26 +149,29 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 opacity: 1,
               }
         }>
-        <IconSprites />
-        <SpeculationRules
-          // URLs In Navigation
-          prerenderPathsOnHover={[
-            "/event-types",
-            "/availability",
-            "/bookings/upcoming",
-            "/teams",
-            "/apps",
-            "/apps/routing-forms/forms",
-            "/workflows",
-            "/insights",
-          ]}
-        />
+        {!isEmbed && <SuperNav />}
+        <div style={!isEmbed ? { paddingTop: "36px" } : undefined}>
+          <IconSprites />
+          <SpeculationRules
+            // URLs In Navigation
+            prerenderPathsOnHover={[
+              "/event-types",
+              "/availability",
+              "/bookings/upcoming",
+              "/teams",
+              "/apps",
+              "/apps/routing-forms/forms",
+              "/workflows",
+              "/insights",
+            ]}
+          />
 
-        <Providers isEmbed={isEmbed} nonce={nonce} country={country}>
-          <AppRouterI18nProvider translations={translations} locale={locale} ns={ns}>
-            {children}
-          </AppRouterI18nProvider>
-        </Providers>
+          <Providers isEmbed={isEmbed} nonce={nonce} country={country}>
+            <AppRouterI18nProvider translations={translations} locale={locale} ns={ns}>
+              {children}
+            </AppRouterI18nProvider>
+          </Providers>
+        </div>
       </body>
     </html>
   );
