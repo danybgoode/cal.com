@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 
 import classNames from "@calcom/ui/classNames";
 
@@ -30,7 +30,7 @@ export const SuperNav = () => {
     return () => document.removeEventListener("click", handleOutsideClick);
   }, [isOpen]);
 
-  let activeApp: "dashboard" | "social" | "support" | "calendar" = "calendar"; // Hardcoded as per instructions
+  const activeApp = "calendar" as "dashboard" | "social" | "support" | "calendar"; // Hardcoded as per instructions
 
   return (
     <>
