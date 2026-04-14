@@ -30,7 +30,7 @@ export const SuperNav = () => {
     return () => document.removeEventListener("click", handleOutsideClick);
   }, [isOpen]);
 
-  const activeApp: "calendar" | "dashboard" | "social" | "support" = "calendar"; // Hardcoded as per instructions
+  let activeApp: "dashboard" | "social" | "support" | "calendar" = "calendar"; // Hardcoded as per instructions
 
   return (
     <>
